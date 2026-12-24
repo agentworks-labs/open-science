@@ -52,7 +52,7 @@ Reported so far: [DiseaseOntology/HumanDiseaseOntology#1651](https://github.com/
 python xref_conflicts.py --hub mondo.obo --other ORDO_en_4.9.owl --other-prefix Orphanet --out mondo_ordo_conflicts.csv
 ```
 
-MONDO (December 2026) vs ORDO 4.9, distinct external IDs (`mondo_ordo_conflicts.csv`, none hand-checked yet):
+MONDO (December 2026) vs ORDO 4.9, distinct external IDs (`mondo_ordo_conflicts.csv`):
 
 | source | agree | unrelated | granularity |
 |---|---|---|---|
@@ -61,3 +61,14 @@ MONDO (December 2026) vs ORDO 4.9, distinct external IDs (`mondo_ordo_conflicts.
 | UMLS | 6694 | 14 | 19 |
 
 Orphanet data: Orphadata, CC BY 4.0.
+
+The 31 `unrelated` rows were hand-checked against MeSH, OMIM titles and UMLS concepts (the last two read through NCBI MedGen) and Orphanet's mapping relations on the Orphadata API. Result in `mondo_ordo_unrelated_checked.csv`, with a label, the side at fault and a note per row:
+
+| label | rows |
+|---|---|
+| error, MONDO side | 8 |
+| error, Orphanet side | 8 |
+| error, both sides | 1 |
+| judgment call (source concept lumps two diseases, or parent/child granularity) | 14 |
+
+The `granularity` rows have not been hand-checked.
