@@ -46,4 +46,18 @@ Reported so far: [DiseaseOntology/HumanDiseaseOntology#1651](https://github.com/
 
 ## Other ontologies
 
-`--other` also accepts Orphanet's ORDO OWL file (`--other-prefix Orphanet`), using only Orphanet's exact ("E") mappings by default. That reader has not yet been tested on a real ORDO release.
+`--other` also accepts Orphanet's ORDO OWL file (`--other-prefix Orphanet`), using only Orphanet's exact ("E") mappings by default. Tested on ORDO 4.9 (download the English `.owl` from orphadata.com):
+
+```
+python xref_conflicts.py --hub mondo.obo --other ORDO_en_4.9.owl --other-prefix Orphanet --out mondo_ordo_conflicts.csv
+```
+
+MONDO (December 2026) vs ORDO 4.9, distinct external IDs (`mondo_ordo_conflicts.csv`, none hand-checked yet):
+
+| source | agree | unrelated | granularity |
+|---|---|---|---|
+| MESH | 2582 | 12 | 15 |
+| OMIM | 3244 | 4 | 27 |
+| UMLS | 6694 | 14 | 19 |
+
+Orphanet data: Orphadata, CC BY 4.0.

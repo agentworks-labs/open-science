@@ -42,18 +42,18 @@ def parse_ordo_owl(path, exact_only=True):
     txt = open(path, encoding="utf8").read()
     oid = lambda iri: "Orphanet:" + iri.rsplit("_", 1)[1]
     terms = {}
-    for m in re.finditer(r'<owl:Class rdf:about="[^"]*?(Orphanet_\d+)">(.*?)</owl:Class>', txt, re.S):
+    for m in re.finditer(r'<(?:owl:)?Class rdf:about="[^"]*?(Orphanet_\d+)">(.*?)</(?:owl:)?Class>', txt, re.S):
         b = m.group(2); i = oid(m.group(1))
         lab = re.search(r"<rdfs:label[^>]*>([^<]*)<", b)
-        terms[i] = {"id": i, "name": lab.group(1) if lab else "", "obs": "OBSOLETE" in b[:2000] or "owl:deprecated" in b,
-                    "p": {oid(p) for p in re.findall(r'rdf:resource="[^"]*?(Orphanet_\d+)"', b)}, "x": []}
+        terms[i] = {"id": i, "name": lab.group(1) if lab else "", "obs": (lab.group(1) if lab else "").upper().startswith("OBSOLETE") or "deprecated" in b,
+                    "p": {oid(p) for p in re.findall(r'<(?:rdfs:subClassOf|(?:owl:)?someValuesFrom) rdf:resource="[^"]*?(Orphanet_\d+)"', b)}, "x": []}
         if not exact_only:
             terms[i]["x"] = [(x, x) for x in re.findall(r"<oboInOwl:hasDbXref[^>]*>([^<]*)<", b)]
     if exact_only:
-        for m in re.finditer(r"<owl:Axiom>(.*?)</owl:Axiom>", txt, re.S):
+        for m in re.finditer(r"<(?:owl:)?Axiom>(.*?)</(?:owl:)?Axiom>", txt, re.S):
             b = m.group(1)
             s = re.search(r'annotatedSource rdf:resource="[^"]*?(Orphanet_\d+)"', b)
-            t = re.search(r"<owl:annotatedTarget[^>]*>([^<]*)<", b)
+            t = re.search(r"<(?:owl:)?annotatedTarget[^>]*>([^<]*)<", b)
             q = re.search(r"<obo:ECO_0000218[^>]*>([^<]*)<", b)
             if s and t and q and q.group(1).strip().startswith("E ") and oid(s.group(1)) in terms:
                 terms[oid(s.group(1))]["x"].append((t.group(1), t.group(1)))

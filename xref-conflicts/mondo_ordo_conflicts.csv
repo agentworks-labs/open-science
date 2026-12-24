@@ -1,0 +1,94 @@
+kind,prefix,external_id,hub_id,hub_name,hub_maps_to,hub_maps_to_name,other_has_id_on,other_has_id_on_name
+unrelated,MESH,MESH:C535323,MONDO:0007925,myelodysplastic syndrome associated with isolated del(5q),Orphanet:86841,Myelodysplastic syndrome associated with isolated del(5q) chromosome abnormality,Orphanet:262038,Partial deletion of the long arm of chromosome 5 syndrome
+unrelated,MESH,MESH:C535934,MONDO:0011559,benign recurrent intrahepatic cholestasis type 2,Orphanet:99961,Benign recurrent intrahepatic cholestasis type 2,Orphanet:79304,Progressive familial intrahepatic cholestasis type 2
+granularity,MESH,MESH:C536137,MONDO:0008264,autosomal dominant medullary cystic kidney disease with or without hyperuricemia,Orphanet:34149,Autosomal dominant tubulointerstitial kidney disease,Orphanet:88949,MUC1-related autosomal dominant tubulointerstitial kidney disease
+unrelated,MESH,MESH:C536150,MONDO:0007566,multiple self-healing squamous epithelioma,Orphanet:65748,Multiple self-healing squamous epithelioma,Orphanet:493,Familial keratoacanthoma
+granularity,MESH,MESH:C536198,MONDO:0016002,"Ehlers-Danlos syndrome, kyphoscoliotic type 1",Orphanet:1900,Kyphoscoliotic Ehlers-Danlos syndrome due to lysyl hydroxylase 1 deficiency,Orphanet:536545,Kyphoscoliotic Ehlers-Danlos syndrome
+unrelated,MESH,MESH:C536373,MONDO:0007123,ankyloblepharon filiforme adnatum-cleft palate syndrome,Orphanet:1072,Ankyloblepharon filiforme adnatum-cleft palate syndrome,Orphanet:91397,Isolated ankyloblepharon filiforme adnatum
+granularity,MESH,MESH:C536377,MONDO:0008798,nonsyndromic congenital nail disorder 4,Orphanet:94150,Anonychia congenita totalis,Orphanet:79143,Isolated congenital anonychia
+granularity,MESH,MESH:C537240,MONDO:0009839,progressive supranuclear palsy-parkinsonism syndrome,Orphanet:240085,Progressive supranuclear palsy-predominant parkinsonism syndrome,Orphanet:99750,Atypical progressive supranuclear palsy syndrome
+granularity,MESH,MESH:C537412,MONDO:0018855,keratosis pilaris atrophicans,Orphanet:498,Keratosis pilaris atrophicans,Orphanet:3406,Ulerythema ophryogenesis
+unrelated,MESH,MESH:C537464,MONDO:0010671,"microphthalmia, syndromic 1",Orphanet:85275,Microphthalmia-ankyloblepharon-intellectual disability syndrome,Orphanet:568,"Microphthalmia, Lenz type"
+unrelated,MESH,MESH:C537770,MONDO:8000015,"46,XY sex reversal 11",Orphanet:983,Testicular regression syndrome,Orphanet:325124,Testicular agenesis
+granularity,MESH,MESH:C537771,MONDO:0019938,anorectal malformation,Orphanet:96346,Anorectal malformation,Orphanet:557,Non-syndromic anorectal malformation
+granularity,MESH,MESH:C562618,MONDO:0013000,porphyria due to ALA dehydratase deficiency,Orphanet:100924,Porphyria due to ALA dehydratase deficiency,Orphanet:95157,Acute hepatic porphyria
+granularity,MESH,MESH:C562632,MONDO:0009054,"autosomal recessive cutis laxa type 2, classic type",Orphanet:357074,"Autosomal recessive cutis laxa type 2, classic type",Orphanet:357058,Autosomal recessive cutis laxa type 2A
+granularity,MESH,MESH:C563775,MONDO:0012215,myofibrillar myopathy 3,Orphanet:268129,Spheroid body myopathy,Orphanet:209224,Myotilinopathy
+granularity,MESH,MESH:C563775,MONDO:0012215,myofibrillar myopathy 3,Orphanet:98911,Distal myotilinopathy,Orphanet:209224,Myotilinopathy
+granularity,MESH,MESH:C564253,MONDO:0008409,"congenital myopathy 7A, myosin storage, autosomal dominant",Orphanet:636965,Autosomal dominant myosin storage myopathy,Orphanet:53698,Myosin storage myopathy
+unrelated,MESH,MESH:C564508,MONDO:0010334,severe motor and intellectual disabilities-sensorineural deafness-dystonia syndrome,Orphanet:369939,Severe motor and intellectual disabilities-sensorineural deafness-dystonia syndrome,Orphanet:369942,CADDS
+unrelated,MESH,MESH:C566908,MONDO:0012703,lissencephaly due to TUBA1A mutation,Orphanet:171680,Lissencephaly due to TUBA1A mutation,Orphanet:102011,Lissencephaly type 3
+granularity,MESH,MESH:D000224,MONDO:0015129,chronic primary adrenal insufficiency,Orphanet:101959,Chronic primary adrenal insufficiency,Orphanet:85138,Addison disease
+unrelated,MESH,MESH:D002819,MONDO:0001595,choreatic disease,Orphanet:1429,Benign hereditary chorea,Orphanet:1431,Paroxysmal dyskinesia
+unrelated,MESH,MESH:D005729,MONDO:0016730,gangliocytoma,Orphanet:251937,Gangliocytoma,Orphanet:251992,Ganglioneuroma
+unrelated,MESH,MESH:D007815,MONDO:0018500,cutaneous larva migrans,Orphanet:423717,Cutaneous larva migrans,Orphanet:504,Creeping myiasis
+granularity,MESH,MESH:D009224,MONDO:0009710,Thomsen and Becker disease,Orphanet:614,Thomsen and Becker disease,Orphanet:206973,Congenital myotonia
+unrelated,MESH,MESH:D010245,MONDO:0000995,familial periodic paralysis,Orphanet:371433,Genetic periodic paralysis,Orphanet:206976,Periodic paralysis
+granularity,MESH,MESH:D011371,MONDO:0015333,progeroid syndrome,Orphanet:139033,Progeroid syndrome,Orphanet:740,Hutchinson-Gilford progeria syndrome
+granularity,MESH,MESH:D044483,MONDO:0008283,Cronkhite-Canada syndrome,Orphanet:2930,Cronkhite-Canada syndrome,Orphanet:104010,Intestinal polyposis syndrome
+granularity,MESH,MESH:D046351,MONDO:0001676,erythropoietic protoporphyria,Orphanet:659681,Erythropoietic porphyria,Orphanet:79278,Autosomal erythropoietic protoporphyria
+granularity,OMIM,OMIM:106100,MONDO:0033946,hereditary angioedema with C1Inh deficiency,Orphanet:528623,Hereditary angioedema with C1Inh deficiency,Orphanet:100050,Hereditary angioedema type 1
+granularity,OMIM,OMIM:118450,MONDO:0016862,Alagille syndrome due to a JAG1 point mutation,Orphanet:261619,Alagille syndrome due to a JAG1 point mutation,Orphanet:52,Alagille syndrome
+granularity,OMIM,OMIM:154800,MONDO:0019023,cutaneous mastocytosis,Orphanet:66646,Cutaneous mastocytosis,Orphanet:98292,Mastocytosis
+granularity,OMIM,OMIM:162200,MONDO:0018975,neurofibromatosis type 1,Orphanet:636,Neurofibromatosis type 1,Orphanet:363700,Neurofibromatosis type 1 due to NF1 mutation or intragenic deletion
+unrelated,OMIM,OMIM:165800,MONDO:0100462,"short stature and advanced bone age, with or without early-onset osteoarthritis and/or osteochondritis dissecans",Orphanet:251262,Familial osteochondritis dissecans,Orphanet:435804,Short stature-advanced bone age-early-onset osteoarthritis syndrome
+granularity,OMIM,OMIM:174900,MONDO:0017380,juvenile polyposis syndrome,Orphanet:2929,Juvenile polyposis syndrome,Orphanet:329971,Generalized juvenile polyposis/juvenile polyposis coli
+granularity,OMIM,OMIM:180200,MONDO:0018160,hereditary retinoblastoma,Orphanet:357027,Hereditary retinoblastoma,Orphanet:790,Retinoblastoma
+granularity,OMIM,OMIM:222500,MONDO:0009106,diastematomyelia,Orphanet:573278,Split cord malformation,Orphanet:1671,Split cord malformation type I
+granularity,OMIM,OMIM:232300,MONDO:0017694,"glycogen storage disease due to acid maltase deficiency, infantile onset",Orphanet:308552,"Glycogen storage disease due to acid maltase deficiency, infantile onset",Orphanet:365,Glycogen storage disease due to acid maltase deficiency
+granularity,OMIM,OMIM:233400,MONDO:0009300,Perrault syndrome 1,Orphanet:642945,Perrault syndrome type 1,Orphanet:2855,Perrault syndrome
+granularity,OMIM,OMIM:240200,MONDO:0015129,chronic primary adrenal insufficiency,Orphanet:101959,Chronic primary adrenal insufficiency,Orphanet:85138,Addison disease
+unrelated,OMIM,OMIM:248200,MONDO:0009549,severe early-childhood-onset retinal dystrophy,Orphanet:364055,Severe early-childhood-onset retinal dystrophy,Orphanet:827,Stargardt disease
+granularity,OMIM,OMIM:250100,MONDO:0009591,"metachromatic leukodystrophy, juvenile form",Orphanet:309263,"Metachromatic leukodystrophy, juvenile form",Orphanet:512,Metachromatic leukodystrophy
+granularity,OMIM,OMIM:256100,MONDO:0009728,nephronophthisis 1,Orphanet:93592,Juvenile nephronophthisis,Orphanet:655,Nephronophthisis
+granularity,OMIM,OMIM:258040,MONDO:0017919,exstrophy-epispadias complex,Orphanet:322,Exstrophy-epispadias complex,Orphanet:93929,Cloacal exstrophy
+granularity,OMIM,OMIM:261600,MONDO:0009861,phenylketonuria,Orphanet:716,Phenylketonuria,Orphanet:708881,Phenylalanine hydroxylase deficiency
+granularity,OMIM,OMIM:270300,MONDO:0024548,peeling skin syndrome 1,Orphanet:263553,Peeling skin syndrome type B,Orphanet:263543,Generalized peeling skin syndrome
+granularity,OMIM,OMIM:300068,MONDO:0019154,androgen insensitivity syndrome,Orphanet:754,Androgen insensitivity syndrome,Orphanet:99429,Complete androgen insensitivity syndrome
+granularity,OMIM,OMIM:307030,MONDO:0010613,inborn glycerol kinase deficiency,Orphanet:308993,Glycerol kinase deficiency,Orphanet:408,Isolated glycerol kinase deficiency
+granularity,OMIM,OMIM:307200,MONDO:0010615,isolated growth hormone deficiency type III,Orphanet:231692,Isolated growth hormone deficiency type III,Orphanet:632,Short stature due to isolated growth hormone deficiency with X-linked hypogammaglobulinemia
+unrelated,OMIM,OMIM:314400,MONDO:0010753,"cardiac valvular dysplasia, X-linked",Orphanet:555877,FLNA-related X-linked myxomatous valvular dysplasia,Orphanet:75497,X-linked Ehlers-Danlos syndrome
+granularity,OMIM,OMIM:600274,MONDO:0010857,semantic dementia,Orphanet:100069,Semantic dementia,Orphanet:282,Frontotemporal dementia
+granularity,OMIM,OMIM:603896,MONDO:0020507,leukoencephalopathy with vanishing white matter 1,Orphanet:99854,Cree leukoencephalopathy,Orphanet:135,CACH syndrome
+granularity,OMIM,OMIM:604302,MONDO:0011429,juvenile idiopathic arthritis,Orphanet:92,Juvenile idiopathic arthritis,Orphanet:85414,Systemic-onset juvenile idiopathic arthritis
+granularity,OMIM,OMIM:604498,MONDO:0800452,congenital amegakaryocytic thrombocytopenia 1,Orphanet:3319,Congenital amegakaryocytic thrombocytopenia,Orphanet:726047,Congenital amegakaryocytic thrombocytopenia-MPL
+unrelated,OMIM,OMIM:607483,MONDO:0011841,biotin-responsive basal ganglia disease,Orphanet:199348,Thiamine-responsive encephalopathy,Orphanet:263410,Infantile spasms-psychomotor retardation-progressive brain atrophy-basal ganglia disease syndrome
+unrelated,OMIM,OMIM:607483,MONDO:0011841,biotin-responsive basal ganglia disease,Orphanet:65284,Biotin-thiamine-responsive basal ganglia disease,Orphanet:263410,Infantile spasms-psychomotor retardation-progressive brain atrophy-basal ganglia disease syndrome
+granularity,OMIM,OMIM:608149,MONDO:0011975,paternal uniparental disomy of chromosome 14,Orphanet:96334,Kagami-Ogata syndrome due to paternal uniparental disomy of chromosome 14,Orphanet:254519,Kagami-Ogata syndrome
+granularity,OMIM,OMIM:609135,MONDO:0015909,aplastic anemia,Orphanet:182040,Rare aplastic anemia,Orphanet:88,Idiopathic aplastic anemia
+granularity,OMIM,OMIM:613406,MONDO:0013256,chromosome 15q24 deletion syndrome,Orphanet:94065,15q24 microdeletion syndrome,Orphanet:500163,Witteveen-Kolk syndrome
+granularity,OMIM,OMIM:616863,MONDO:0958071,Hao-Fountain syndrome due to USP7 mutation,Orphanet:643538,Hao-Fountain syndrome due to USP7 mutation,Orphanet:643549,Hao-Fountain syndrome
+granularity,OMIM,OMIM:619911,MONDO:0859257,intellectual developmental disorder with language impairment and early-onset DOPA-responsive dystonia-parkinsonism,Orphanet:660017,Developmental delay-language impairment-dopa responsive dystonia-parkinsonism syndrome,Orphanet:660012,Developmental delay-language impairment-dopa responsive dystonia-parkinsonism syndrome due to a NR4A2 point mutation
+granularity,UMLS,UMLS:C0001403,MONDO:0015129,chronic primary adrenal insufficiency,Orphanet:101959,Chronic primary adrenal insufficiency,Orphanet:85138,Addison disease
+granularity,UMLS,UMLS:C0014518,MONDO:0019810,toxic epidermal necrolysis,Orphanet:95455,Stevens-Johnson syndrome/toxic epidermal necrolysis spectrum,Orphanet:537,Toxic epidermal necrolysis
+granularity,UMLS,UMLS:C0019829,MONDO:0009348,classic Hodgkin lymphoma,Orphanet:391,Classic Hodgkin lymphoma,Orphanet:98293,Hodgkin lymphoma
+unrelated,UMLS,UMLS:C0032197,MONDO:0008495,platelet storage pool deficiency,Orphanet:734,Alpha delta granule deficiency,Orphanet:248340,Isolated delta-storage pool disease
+unrelated,UMLS,UMLS:C0040588,MONDO:0008586,esophageal atresia/tracheoesophageal fistula,Orphanet:1199,Esophageal atresia,Orphanet:454750,Isolated tracheoesophageal fistula
+unrelated,UMLS,UMLS:C0079588,MONDO:0010622,recessive X-linked ichthyosis,Orphanet:461,Recessive X-linked ichthyosis,Orphanet:281210,X-linked ichthyosis syndrome
+granularity,UMLS,UMLS:C0162568,MONDO:0001676,erythropoietic protoporphyria,Orphanet:659681,Erythropoietic porphyria,Orphanet:79278,Autosomal erythropoietic protoporphyria
+granularity,UMLS,UMLS:C0162674,MONDO:0005181,progressive external ophthalmoplegia,Orphanet:520820,Progressive external ophthalmoplegia,Orphanet:663,Mitochondrial DNA-related progressive external ophthalmoplegia
+granularity,UMLS,UMLS:C0175816,MONDO:0016450,"autoimmune hemolytic anemia, cold type",Orphanet:228312,"Autoimmune hemolytic anemia, cold type",Orphanet:56425,Cold agglutinin disease
+granularity,UMLS,UMLS:C0242647,MONDO:0007650,MALT lymphoma,Orphanet:52417,MALT lymphoma,Orphanet:300912,Marginal zone lymphoma
+unrelated,UMLS,UMLS:C0268252,MONDO:0016091,adult Krabbe disease,Orphanet:206448,Adult Krabbe disease,Orphanet:206443,Late-infantile/juvenile Krabbe disease
+granularity,UMLS,UMLS:C0338078,MONDO:0017825,silent pituitary adenoma,Orphanet:314786,Silent pituitary adenoma,Orphanet:91349,Non-functioning pituitary adenoma
+granularity,UMLS,UMLS:C0393576,MONDO:0008695,VPS13A-related neurodegenerative disease,Orphanet:2388,Choreoacanthocytosis,Orphanet:263440,Neuroacanthocytosis
+granularity,UMLS,UMLS:C0398746,MONDO:0009947,glutathione synthetase deficiency with 5-oxoprolinuria,Orphanet:289846,Glutathione synthetase deficiency with 5-oxoprolinuria,Orphanet:32,Glutathione synthetase deficiency
+unrelated,UMLS,UMLS:C0410180,MONDO:0100100,congenital myopathy 3 with rigid spine,Orphanet:84132,Desmin-related myopathy with Mallory body-like inclusions,Orphanet:97244,Rigid spine syndrome
+granularity,UMLS,UMLS:C0472813,MONDO:0010615,isolated growth hormone deficiency type III,Orphanet:231692,Isolated growth hormone deficiency type III,Orphanet:632,Short stature due to isolated growth hormone deficiency with X-linked hypogammaglobulinemia
+unrelated,UMLS,UMLS:C0748540,MONDO:0016358,limited cutaneous systemic sclerosis,Orphanet:220402,Limited cutaneous systemic sclerosis,Orphanet:220407,Limited systemic sclerosis
+unrelated,UMLS,UMLS:C0796016,MONDO:0010671,"microphthalmia, syndromic 1",Orphanet:85275,Microphthalmia-ankyloblepharon-intellectual disability syndrome,Orphanet:568,"Microphthalmia, Lenz type"
+unrelated,UMLS,UMLS:C0796274,MONDO:0024537,Brown-Vialetto-van Laere syndrome 1,Orphanet:572550,RFVT3-related riboflavin transporter deficiency,Orphanet:572543,RFVT2-related riboflavin transporter deficiency
+unrelated,UMLS,UMLS:C1832409,MONDO:0015526,cold-induced sweating syndrome,Orphanet:157820,Cold-induced sweating syndrome,Orphanet:1545,Crisponi syndrome
+granularity,UMLS,UMLS:C1842160,MONDO:0008409,"congenital myopathy 7A, myosin storage, autosomal dominant",Orphanet:636965,Autosomal dominant myosin storage myopathy,Orphanet:53698,Myosin storage myopathy
+granularity,UMLS,UMLS:C1850321,MONDO:0017919,exstrophy-epispadias complex,Orphanet:322,Exstrophy-epispadias complex,Orphanet:93929,Cloacal exstrophy
+granularity,UMLS,UMLS:C1853490,MONDO:0011652,Phelan-McDermid syndrome,Orphanet:48652,Phelan-McDermid syndrome,Orphanet:662169,Phelan-McDermid syndrome due to 22q13.3 deletion
+granularity,UMLS,UMLS:C1864871,MONDO:0012496,Koolen-de Vries syndrome,Orphanet:96169,Koolen-De Vries syndrome,Orphanet:363958,17q21.31 microdeletion syndrome
+unrelated,UMLS,UMLS:C2711630,MONDO:0015131,combined immunodeficiency,Orphanet:101972,Combined T and B cell immunodeficiency,Orphanet:331217,Syndrome with combined immunodeficiency
+unrelated,UMLS,UMLS:C3553538,MONDO:0013867,Brown-Vialetto-van Laere syndrome 2,Orphanet:572543,RFVT2-related riboflavin transporter deficiency,Orphanet:572550,RFVT3-related riboflavin transporter deficiency
+unrelated,UMLS,UMLS:C3806634,MONDO:0010334,severe motor and intellectual disabilities-sensorineural deafness-dystonia syndrome,Orphanet:369939,Severe motor and intellectual disabilities-sensorineural deafness-dystonia syndrome,Orphanet:369942,CADDS
+granularity,UMLS,UMLS:C3888018,MONDO:0017182,familial hyperinsulinism,Orphanet:276525,Familial hyperinsulinism,Orphanet:657,Congenital isolated hyperinsulinism
+granularity,UMLS,UMLS:C4015357,MONDO:1060108,PURA-related severe neonatal hypotonia-seizures-encephalopathy syndrome,Orphanet:438213,PURA-related severe neonatal hypotonia-seizures-encephalopathy syndrome,Orphanet:438216,PURA-related severe neonatal hypotonia-seizures-encephalopathy syndrome due to a point mutation
+granularity,UMLS,UMLS:C4225274,MONDO:0014700,Au-Kline syndrome,Orphanet:453504,Neurodevelopmental disorder-craniofacial dysmorphism-cardiac defect-skeletal anomalies syndrome due to a point mutation,Orphanet:453499,Neurodevelopmental disorder-craniofacial dysmorphism-cardiac defect-skeletal anomalies syndrome
+granularity,UMLS,UMLS:C4310804,MONDO:0044700,SIN3A-related intellectual disability syndrome due to a point mutation,Orphanet:500166,SIN3-related intellectual disability syndrome due to a point mutation,Orphanet:500163,Witteveen-Kolk syndrome
+unrelated,UMLS,UMLS:C4693672,MONDO:0033482,spinocerebellar ataxia 47,Orphanet:642747,PUM1-related cerebellar ataxia,Orphanet:589515,PUM1-associated developmental disability-ataxia-seizure syndrome
+unrelated,UMLS,UMLS:C4749918,MONDO:0013947,"neuronopathy, distal hereditary motor, autosomal recessive 5",Orphanet:443950,DNAJB2-related Charcot-Marie-Tooth disease type 2,Orphanet:314485,Young adult-onset distal hereditary motor neuropathy
