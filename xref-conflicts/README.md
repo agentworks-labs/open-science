@@ -62,13 +62,13 @@ MONDO (December 2026) vs ORDO 4.9, distinct external IDs (`mondo_ordo_conflicts.
 
 Orphanet data: Orphadata, CC BY 4.0.
 
-The 31 `unrelated` rows were hand-checked against MeSH, OMIM titles and UMLS concepts (the last two read through NCBI MedGen) and Orphanet's mapping relations on the Orphadata API. Result in `mondo_ordo_unrelated_checked.csv`, with a label, the side at fault and a note per row:
+The 31 `unrelated` rows were hand-checked against MeSH, OMIM titles and UMLS concepts (the last two read through NCBI MedGen) and Orphanet's mapping relations on the Orphadata API. The four OMIM IDs were then re-checked on omim.org itself (27 Dec 2026), which changed two labels. Result in `mondo_ordo_unrelated_checked.csv`, with a label, the side at fault and a note per row:
 
 | label | rows |
 |---|---|
-| error, MONDO side | 8 |
-| error, Orphanet side | 8 |
+| error, MONDO side | 7 |
+| error, Orphanet side | 10 |
 | error, both sides | 1 |
-| judgment call (source concept lumps two diseases, or parent/child granularity) | 14 |
+| judgment call (source concept lumps two diseases, or parent/child granularity) | 13 |
 
 The `granularity` rows have not been hand-checked.
